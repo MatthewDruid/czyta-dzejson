@@ -1,0 +1,13 @@
+[package]
+name = "czyta-dzejson"
+version = "0.1.0"
+edition = "2024"
+description = "Prosta przeglądarka i edytor plików JSON i XML"
+license = "MIT"
+
+[dependencies]
+eframe = "0.38.0"
+quick-xml = "0.42.0"
+rfd = "0.18.0"
+serde_json = { version = "1.0.157", features = ["preserve_order", "arbitrary_precision"] }
+serde_json_path = "0.7.2"
